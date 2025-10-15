@@ -1,0 +1,5 @@
+D:\git-repos\SoftwareTesting\gtest_project\src\calculator.cpp;D:\git-repos\SoftwareTesting\gtest_project\build\calc_tests.dir\Debug\calculator.obj
+D:\git-repos\SoftwareTesting\gtest_project\tests\calc_fixture_test.cpp;D:\git-repos\SoftwareTesting\gtest_project\build\calc_tests.dir\Debug\calc_fixture_test.obj
+D:\git-repos\SoftwareTesting\gtest_project\tests\calc_param_test.cpp;D:\git-repos\SoftwareTesting\gtest_project\build\calc_tests.dir\Debug\calc_param_test.obj
+D:\git-repos\SoftwareTesting\gtest_project\tests\calc_mock_test.cpp;D:\git-repos\SoftwareTesting\gtest_project\build\calc_tests.dir\Debug\calc_mock_test.obj
+D:\git-repos\SoftwareTesting\gtest_project\tests\calc_death_test.cpp;D:\git-repos\SoftwareTesting\gtest_project\build\calc_tests.dir\Debug\calc_death_test.obj

@@ -1,0 +1,5 @@
+if(EXISTS "D:/git-repos/SoftwareTesting/gtest_project/build/calc_tests[1]_tests.cmake")
+  include("D:/git-repos/SoftwareTesting/gtest_project/build/calc_tests[1]_tests.cmake")
+else()
+  add_test(calc_tests_NOT_BUILT calc_tests_NOT_BUILT)
+endif()

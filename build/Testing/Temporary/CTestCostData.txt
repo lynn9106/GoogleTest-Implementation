@@ -1,0 +1,19 @@
+calc_tests_NOT_BUILT 0 0
+CalculatorDeathTest.TerminateWhenMockLoggerThrowsInNoexceptLogging 0 0
+CalcFixture.ExpBasic 12 0.00119034
+CalcFixture.LogBasic 12 0.00107247
+CalcFixture.Exceptions 12 0.00117824
+CalcFixture.Mean_ShouldBeArithmeticAverage_ButWeInjectedABug 0 0
+CalcFixture.Mean_BulkCases_WithScopedTrace 0 0
+CalculatorMock.LogsOnCallsInOrder 11 0.00113012
+CalculatorMock.NoLoggerNoCalls 11 0.0010697
+Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F> 11 0.00110914
+Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40> 11 0.00116735
+Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F> 11 0.000962355
+Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00> 11 0.00104385
+Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F> 11 0.00102021
+Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40> 11 0.00114712
+CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging 9 0.00310922
+CalcFixture.Mean_SingleCase 3 0.00423437
+CalcFixture.Mean_MultiCases_WithScopedTrace 3 0.0040631
+---

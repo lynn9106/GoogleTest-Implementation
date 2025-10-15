@@ -1,0 +1,382 @@
+Start testing: Oct 15 20:02 台北標準時間
+----------------------------------------------------------
+1/14 Testing: CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging
+1/14 Test: CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalculatorDeathTest
+[ RUN      ] CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+[       OK ] CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging (14 ms)
+[----------] 1 test from CalculatorDeathTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging" end time: Oct 15 20:02 台北標準時間
+"CalculatorDeathTest.TerminateWhenLoggerThrowsInNoexceptLogging" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/14 Testing: CalcFixture.ExpBasic
+2/14 Test: CalcFixture.ExpBasic
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalcFixture.ExpBasic" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalcFixture.ExpBasic" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalcFixture.ExpBasic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalcFixture
+[ RUN      ] CalcFixture.ExpBasic
+[       OK ] CalcFixture.ExpBasic (0 ms)
+[----------] 1 test from CalcFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalcFixture.ExpBasic" end time: Oct 15 20:02 台北標準時間
+"CalcFixture.ExpBasic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/14 Testing: CalcFixture.LogBasic
+3/14 Test: CalcFixture.LogBasic
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalcFixture.LogBasic" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalcFixture.LogBasic" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalcFixture.LogBasic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalcFixture
+[ RUN      ] CalcFixture.LogBasic
+[       OK ] CalcFixture.LogBasic (0 ms)
+[----------] 1 test from CalcFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalcFixture.LogBasic" end time: Oct 15 20:02 台北標準時間
+"CalcFixture.LogBasic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/14 Testing: CalcFixture.Exceptions
+4/14 Test: CalcFixture.Exceptions
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalcFixture.Exceptions" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalcFixture.Exceptions" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalcFixture.Exceptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalcFixture
+[ RUN      ] CalcFixture.Exceptions
+[       OK ] CalcFixture.Exceptions (0 ms)
+[----------] 1 test from CalcFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalcFixture.Exceptions" end time: Oct 15 20:02 台北標準時間
+"CalcFixture.Exceptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/14 Testing: CalcFixture.Mean_SingleCase
+5/14 Test: CalcFixture.Mean_SingleCase
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalcFixture.Mean_SingleCase" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalcFixture.Mean_SingleCase" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalcFixture.Mean_SingleCase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalcFixture
+[ RUN      ] CalcFixture.Mean_SingleCase
+[       OK ] CalcFixture.Mean_SingleCase (0 ms)
+[----------] 1 test from CalcFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalcFixture.Mean_SingleCase" end time: Oct 15 20:02 台北標準時間
+"CalcFixture.Mean_SingleCase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/14 Testing: CalcFixture.Mean_MultiCases_WithScopedTrace
+6/14 Test: CalcFixture.Mean_MultiCases_WithScopedTrace
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalcFixture.Mean_MultiCases_WithScopedTrace" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalcFixture.Mean_MultiCases_WithScopedTrace" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalcFixture.Mean_MultiCases_WithScopedTrace
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalcFixture
+[ RUN      ] CalcFixture.Mean_MultiCases_WithScopedTrace
+[       OK ] CalcFixture.Mean_MultiCases_WithScopedTrace (0 ms)
+[----------] 1 test from CalcFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalcFixture.Mean_MultiCases_WithScopedTrace" end time: Oct 15 20:02 台北標準時間
+"CalcFixture.Mean_MultiCases_WithScopedTrace" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/14 Testing: CalculatorMock.LogsOnCallsInOrder
+7/14 Test: CalculatorMock.LogsOnCallsInOrder
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalculatorMock.LogsOnCallsInOrder" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalculatorMock.LogsOnCallsInOrder" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalculatorMock.LogsOnCallsInOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalculatorMock
+[ RUN      ] CalculatorMock.LogsOnCallsInOrder
+[       OK ] CalculatorMock.LogsOnCallsInOrder (0 ms)
+[----------] 1 test from CalculatorMock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalculatorMock.LogsOnCallsInOrder" end time: Oct 15 20:02 台北標準時間
+"CalculatorMock.LogsOnCallsInOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/14 Testing: CalculatorMock.NoLoggerNoCalls
+8/14 Test: CalculatorMock.NoLoggerNoCalls
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=CalculatorMock.NoLoggerNoCalls" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"CalculatorMock.NoLoggerNoCalls" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CalculatorMock.NoLoggerNoCalls
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CalculatorMock
+[ RUN      ] CalculatorMock.NoLoggerNoCalls
+[       OK ] CalculatorMock.NoLoggerNoCalls (0 ms)
+[----------] 1 test from CalculatorMock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CalculatorMock.NoLoggerNoCalls" end time: Oct 15 20:02 台北標準時間
+"CalculatorMock.NoLoggerNoCalls" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/14 Testing: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F>
+9/14 Test: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/ExpParamTest.Works/0" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/ExpParamTest.Works/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/ExpParamTest
+[ RUN      ] Basic/ExpParamTest.Works/0
+[       OK ] Basic/ExpParamTest.Works/0 (0 ms)
+[----------] 1 test from Basic/ExpParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F>" end time: Oct 15 20:02 台北標準時間
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 00-00 00-00 00-00 00-00 F0-3F>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/14 Testing: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40>
+10/14 Test: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/ExpParamTest.Works/1" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/ExpParamTest.Works/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/ExpParamTest
+[ RUN      ] Basic/ExpParamTest.Works/1
+[       OK ] Basic/ExpParamTest.Works/1 (0 ms)
+[----------] 1 test from Basic/ExpParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40>" end time: Oct 15 20:02 台北標準時間
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 69-57 14-8B 0A-BF 05-40>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/14 Testing: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F>
+11/14 Test: Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/ExpParamTest.Works/2" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/ExpParamTest.Works/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/ExpParamTest
+[ RUN      ] Basic/ExpParamTest.Works/2
+[       OK ] Basic/ExpParamTest.Works/2 (0 ms)
+[----------] 1 test from Basic/ExpParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F>" end time: Oct 15 20:02 台北標準時間
+"Basic/ExpParamTest.Works/16-byte object <00-00 00-00 00-00 F0-BF 38-EF 2C-36 56-8B D7-3F>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/14 Testing: Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00>
+12/14 Test: Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/LogParamTest.Works/0" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/LogParamTest.Works/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/LogParamTest
+[ RUN      ] Basic/LogParamTest.Works/0
+[       OK ] Basic/LogParamTest.Works/0 (0 ms)
+[----------] 1 test from Basic/LogParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00>" end time: Oct 15 20:02 台北標準時間
+"Basic/LogParamTest.Works/16-byte object <00-00 00-00 00-00 F0-3F 00-00 00-00 00-00 00-00>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/14 Testing: Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F>
+13/14 Test: Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/LogParamTest.Works/1" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/LogParamTest.Works/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/LogParamTest
+[ RUN      ] Basic/LogParamTest.Works/1
+[       OK ] Basic/LogParamTest.Works/1 (0 ms)
+[----------] 1 test from Basic/LogParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F>" end time: Oct 15 20:02 台北標準時間
+"Basic/LogParamTest.Works/16-byte object <69-57 14-8B 0A-BF 05-40 00-00 00-00 00-00 F0-3F>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/14 Testing: Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40>
+14/14 Test: Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40>
+Command: "D:/git-repos/SoftwareTesting/gtest_project/build/Debug/calc_tests.exe" "--gtest_filter=Basic/LogParamTest.Works/2" "--gtest_also_run_disabled_tests"
+Directory: D:/git-repos/SoftwareTesting/gtest_project/build
+"Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40>" start time: Oct 15 20:02 台北標準時間
+Output:
+----------------------------------------------------------
+Running main() from D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Basic/LogParamTest.Works/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic/LogParamTest
+[ RUN      ] Basic/LogParamTest.Works/2
+[       OK ] Basic/LogParamTest.Works/2 (0 ms)
+[----------] 1 test from Basic/LogParamTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40>" end time: Oct 15 20:02 台北標準時間
+"Basic/LogParamTest.Works/16-byte object <06-B1 6F-BF E5-15 34-40 00-00 00-00 00-00 08-40>" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 15 20:02 台北標準時間

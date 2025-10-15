@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

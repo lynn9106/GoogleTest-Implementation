@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\af0512de202541a33a6139a01a327eff\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\f134cfed2ee40809cce0e42ef4fd03a7\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\dc02282a90cee591424812ec5774282f\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\git-repos\SoftwareTesting\gtest_project\build\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{83FA40D1-75B2-3577-BA55-BDB31170CABA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

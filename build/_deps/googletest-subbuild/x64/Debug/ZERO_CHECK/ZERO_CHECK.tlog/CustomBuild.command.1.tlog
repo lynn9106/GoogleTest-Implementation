@@ -1,0 +1,10 @@
+^D:\GIT-REPOS\SOFTWARETESTING\GTEST_PROJECT\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\DC02282A90CEE591424812EC5774282F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild -BD:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/googletest-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

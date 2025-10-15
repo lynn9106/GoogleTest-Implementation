@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/dc02282a90cee591424812ec5774282f/googletest-populate.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/f134cfed2ee40809cce0e42ef4fd03a7/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-build.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-download.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-install.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-test.rule"
+		},
+		{
+			"file" : "D:/git-repos/SoftwareTesting/gtest_project/build/_deps/googletest-subbuild/CMakeFiles/af0512de202541a33a6139a01a327eff/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}
